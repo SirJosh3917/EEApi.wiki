@@ -8,9 +8,9 @@
 
 ## About Class
 
-Online Wrapper gets it's information from the [/online](https://ee-api.lrussell.net/online) part of Lrussell's API.
+Online Wrapper gets it's information from the [/online](http://ee-api.lrussell.net/online) part of Lrussell's API.
 
->https://ee-api.lrussell.net/online
+>http://ee-api.lrussell.net/online
 
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
