@@ -1,2 +1,7 @@
-#Simple Overlay Wrapper.
-This wrapper simply inherits all of it's properties from OnlineWrapper, and gets passed on for user friendliness. The real deal is at [OnlineWrapper,]() where all of the stuff you really need to know is at.
+# Simple Overlay Wrapper.
+
+**Consider seeing [OnlineWrapper](https://github.com/SirJosh3917/EEApi/wiki/OnlinePlayer)**
+
+**Consider seeing [OnlinePlayer](https://github.com/SirJosh3917/EEApi/wiki/OnlinePlayer)**
+
+This wrapper simply inherits all of it's properties from OnlineWrapper, and gets passed on for user friendliness. The real deal is at [OnlineWrapper,](https://github.com/SirJosh3917/EEApi/wiki/OnlinePlayer) where all of the stuff you really need to know is at.
