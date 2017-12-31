@@ -1,0 +1,2 @@
+#Simple Overlay Wrapper.
+This wrapper simply inherits all of it's properties from FriendsWrapper, and gets passed on for user friendliness. The real deal is at [FriendsWrapper,]() where all of the stuff you really need to know is at.
