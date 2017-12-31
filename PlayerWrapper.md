@@ -12,6 +12,8 @@ PlayerWrapper gets it's information from the [/player/](http://ee-api.lrussell.n
 
 >http://ee-api.lrussell.net/player/
 
+PlayerWrapper also has a class inside of it: PlayerWrapper.World
+
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
 | WorldsHave | PlayerWrapper.World[] | The worlds the player has
@@ -35,3 +37,12 @@ PlayerWrapper gets it's information from the [/player/](http://ee-api.lrussell.n
 | IsModerator | bool? | If the player is a moderator
 | IsAdministrator | bool? | if the player is an administrator
 | Worlds | Dictionary<string, string> | The worlds in JSON form
+
+### PlayerWrapper.World
+
+**Inherits [Wrapper](https://github.com/SirJosh3917/EEApi/wiki/Meet-the-Wrappers)**
+
+| Properties | Class Type | Purpose |
+|:---------- |:----------:| -------:|
+| WorldId | string | The WorldId of the world.
+| WorldName | string | The name of the world in question.
