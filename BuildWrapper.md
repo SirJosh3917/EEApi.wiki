@@ -1,6 +1,8 @@
-#BuildWrapper
+# BuildWrapper
 
 **Inherits [Wrapper](https://github.com/SirJosh3917/EEApi/wiki/Meet-the-Wrappers)**
+
+**Consider seeing [Build](https://github.com/SirJosh3917/EEApi/wiki/Build)**
 
 ## About Class
 
