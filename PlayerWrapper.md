@@ -36,7 +36,6 @@ PlayerWrapper also has a class inside of it: PlayerWrapper.World
 | IsGold | bool? | If the player is a gold member
 | IsModerator | bool? | If the player is a moderator
 | IsAdministrator | bool? | if the player is an administrator
-| Worlds | Dictionary<string, string> | The worlds in JSON form
 
 ### PlayerWrapper.World
 
