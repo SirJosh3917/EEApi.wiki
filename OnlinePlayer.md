@@ -14,5 +14,5 @@ Online Wrapper is the class used for every online member from the /online part o
 
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
-| UserId     | string     | The USerID of the user. e.g simple1376194136189x3
+| UserId     | string     | The UserID of the user. e.g simple1376194136189x3
 | Username   | string     | The Username of the user. e.g. lrussell887
