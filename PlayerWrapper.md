@@ -4,7 +4,7 @@
 
 **Consider seeing [Player](https://github.com/SirJosh3917/EEApi/wiki/Player)**
 
-**Consider seeing [PlayerWrapper.World](#PlayerWrapper.World)**
+**Consider seeing [PlayerWrapper.World](#playerwrapper-world)**
 
 ## About Class
 
@@ -37,7 +37,7 @@ PlayerWrapper also has a class inside of it: PlayerWrapper.World
 | IsModerator | bool? | If the player is a moderator
 | IsAdministrator | bool? | if the player is an administrator
 
-### PlayerWrapper.World
+### PlayerWrapper.World {#playerwrapper-world}
 
 **Inherits [Wrapper](https://github.com/SirJosh3917/EEApi/wiki/Meet-the-Wrappers)**
 
