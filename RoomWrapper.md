@@ -18,7 +18,7 @@ RoomWrapper is a wrapper for each room from the [/lobby](http://ee-api.lrussell.
 | Id | string | The world ID of the room
 | Description | string | The description of the world, set by the owner.
 | Online | int? | The amount of online players in the world.
-| Favourites | int? | The amount of favourites given to the world.
+| Favorites | int? | The amount of favorites given to the world.
 | Likes | int? | The amount of likes given to the world.
 | NeedsKey | bool? | If you need a key to edit
 | Owned | string | If it is owned by an owner, who is it? ( Blank if there is no owner, e.g. open world )
