@@ -14,5 +14,5 @@ BuildWrapper gets it's information from the [/](http://ee-api.lrussell.net/) par
 |:---------- |:----------:| -------:|
 | HostName   | string     | The name of the host being used to serve API requests
 | BuildDate  | DateTime   | The date of the EE Api build ( used as version information )
-| Uptime     | TimeSpan   | The amount of time the API has been up for concurrently
+| UpTime     | TimeSpan   | The amount of time the API has been up for concurrently
 | Time       | DateTime   | The time it is for the server when it received your request.
