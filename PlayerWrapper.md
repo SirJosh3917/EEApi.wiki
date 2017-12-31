@@ -22,9 +22,9 @@ PlayerWrapper also has a class inside of it: PlayerWrapper.World
 | MaximumEnergy | int? | The maximum amount of energy the player can have at any moment
 | CurrentEnergy | int? | The amount of energy the player has currently
 | Gems | int? | The amount of gems the player currently has
-| LastLogin | DateTime | The last time the player has logged into EE
-| LastMagicCoin | string | The last time the player has collected a magic coin
-| RegistrationDate | DateTime | When the user registered their account
+| LastLogin | DateTime? | The last time the player has logged into EE
+| LastMagicCoin | DateTime? | The last time the player has collected a magic coin
+| RegistrationDate | DateTime? | When the user registered their account
 | LoginStreak | int? | How many days the user has logged in a row
 | TotalItems | int? | The total amount of items that player has bought
 | Smiley | int? | The smiley the player was last seen wearing, or is currently wearing.
