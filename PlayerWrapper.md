@@ -4,7 +4,7 @@
 
 **Consider seeing [Player](https://github.com/SirJosh3917/EEApi/wiki/Player)**
 
-**Consider seeing [PlayerWrapper.World](#playerwrapper-world)**
+**Consider seeing [PlayerWrapper.World](playerwrapper-world)**
 
 ## About Class
 
