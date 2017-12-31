@@ -1,5 +1,6 @@
 * [Getting Started](https://github.com/SirJosh3917/EEApi/wiki/Getting-Started)
-* [The Get Class](https://github.com/SirJosh3917/EEApi/wiki/)
+* [The Get Class](https://github.com/SirJosh3917/EEApi/wiki/The-Get-Class)
+* [IsError](https://github.com/SirJosh3917/EEApi/wiki/IsError)
 * [Meet the Wrappers](https://github.com/SirJosh3917/EEApi/wiki/Meet-The-Wrappers)
   * [ErrorWrapper](https://github.com/SirJosh3917/EEApi/wiki/ErrorWrapper)
   * [Build](https://github.com/SirJosh3917/EEApi/wiki/Build)
