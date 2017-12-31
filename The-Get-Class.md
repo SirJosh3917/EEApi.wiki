@@ -82,7 +82,7 @@ Purpose: Returns to you a [Lobby (consider seeing Lobby)](https://github.com/Sir
 
 >`EEApi.Get.Friends();`
 
-Purpose: Returns to you a [ (consider seeing )](https://github.com/SirJosh3917/EEApi/wiki/) by requesting it from Lrussell's EEApi.
+Purpose: Returns to you a [Friends (consider seeing Friends)](https://github.com/SirJosh3917/EEApi/wiki/Friends) by requesting it from Lrussell's EEApi.
 
 | Returns | Function Name | Parameters
 | --- | --- | ---
