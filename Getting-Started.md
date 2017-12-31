@@ -1,6 +1,6 @@
 # Getting started with EEApi
 
-To see an example of EEApi in use, check out the [EEApiTester]() demo project code. It shows a basic usage of the api in action.
+To see an example of EEApi in use, check out the [EEApiTester](https://github.com/SirJosh3917/EEApi/blob/master/src/EEApiTester/Program.cs) demo project code. It shows a basic usage of the api in action.
 
 ## How do I start using it?
 You don't "start using EEApi". EEApi is statically based, so there's no definitions or anything that you have to setup. It's just ready, set, go!
