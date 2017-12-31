@@ -1,0 +1,2 @@
+#Simple Overlay Wrapper.
+This wrapper simply inherits all of it's properties from OnlineWrapper, and gets passed on for user friendliness. The real deal is at [OnlineWrapper,]() where all of the stuff you really need to know is at.
