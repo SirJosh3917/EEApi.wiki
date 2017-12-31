@@ -6,9 +6,9 @@
 
 ## About Class
 
-Build Wrapper gets it's information from the [/](https://ee-api.lrussell.net/) part of Lrussell's API.
+Build Wrapper gets it's information from the [/](http://ee-api.lrussell.net/) part of Lrussell's API.
 
->https://ee-api.lrussell.net/
+>http://ee-api.lrussell.net/
 
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
