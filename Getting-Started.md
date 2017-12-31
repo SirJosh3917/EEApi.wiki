@@ -5,7 +5,7 @@ To see an example of EEApi in use, check out the [EEApiTester]() demo project co
 ## How do I start using it?
 You don't "start using EEApi". EEApi is statically based, so there's no definitions or anything that you have to setup. It's just ready, set, go!
 
-1. Add `using EEApi;'` to the top of your project.
+1. Add `using EEApi;` to the top of your project.
 1. You've started using it!
 
 ## How do I do stuff with it?
