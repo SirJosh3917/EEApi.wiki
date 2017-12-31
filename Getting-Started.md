@@ -13,4 +13,4 @@ To start doing stuff with it, just reference the `Get` class of EEApi.
 
 >`EEApi.Get`
 
-This class has everything you need to use for EEApi. Everything else is irrelevant. [If you want to know more about the Get class, see here.]()
+This class has everything you need to use for EEApi. Everything else is irrelevant. [If you want to know more about the Get class, see here.](https://github.com/SirJosh3917/EEApi/wiki/The-Get-Class)
