@@ -12,4 +12,4 @@ GameWrapper gets it's information from the [/game](http://ee-api.lrussell.net/ga
 
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
-| Version | int | Provides EE's Game Version, also found in { config, config, verison }.
+| Version | int? | Provides EE's Game Version, also found in { config, config, verison }.
