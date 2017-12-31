@@ -1,7 +1,10 @@
 #OnlineWrapper
 
 **Inherits [Wrapper](https://github.com/SirJosh3917/EEApi/wiki/Meet-the-Wrappers)**
-**Consider seeing [OnlineWrapper]()**
+
+**Consider seeing [Online](https://github.com/SirJosh3917/EEApi/wiki/Online)**
+
+**Consider seeing [OnlineWrapper](https://github.com/SirJosh3917/EEApi/wiki/OnlineWrapper)**
 
 ## About Class
 
