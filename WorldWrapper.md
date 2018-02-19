@@ -16,7 +16,7 @@ WorldWrapper gets it's information from the [/world/](http://ee-api.lrussell.net
 | Name | string | The name of the world set by the owner
 | Owner | string | The owner of the world
 | WorldDescription | string | The description of the world set by the owner
-| BackgroundColor | string | The background color of the world
+| BackgroundColor | uint | The background color of the world
 | IsFeatured | bool? | Is it in the featured list/tab of EE?
 | Width | int? | How wide is it, in blocks
 | Height | int? | How high is it, in blocks
