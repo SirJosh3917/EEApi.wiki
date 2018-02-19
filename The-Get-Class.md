@@ -2,6 +2,12 @@
 
 The Get Class is unique. It's the main entry point, and only thing you should be using in EEApi. Everything else is irrelevant.
 
+## ChugMode
+
+>`EEApi.Get.ChugMode;`
+
+Purpose: ChugMode automatically de-nullifies any variables before they're passed onto you. This could be useful if you're too lazy to properly check for errors.
+
 ## WrapperUpToDate
 
 >`EEApi.Get.WrapperUpToDate(out error);`
