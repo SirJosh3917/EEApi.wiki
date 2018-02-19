@@ -14,4 +14,4 @@ Build Wrapper gets it's information from the [/friends](http://ee-api.lrussell.n
 
 | Properties | Class Type | Purpose |
 |:---------- |:----------:| -------:|
-| Friends    | FriendWrapper[] | The friends of the API
+| FriendsList    | FriendWrapper[] | The friends of the API
