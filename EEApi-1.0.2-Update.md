@@ -1,0 +1,1 @@
+EEApi 1.0.2 and onward, the API no longer has internal wrappers for wrappers. Please keep this in mind when browsing the EEApi Documentation.
