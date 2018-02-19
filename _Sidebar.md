@@ -1,4 +1,5 @@
 * [Getting Started](https://github.com/SirJosh3917/EEApi/wiki/Getting-Started)
+* [EEApi 1.0.2 Change](https://github.com/SirJosh3917/EEApi/wiki/EEApi-1.0.2-Update)
 * [The Get Class](https://github.com/SirJosh3917/EEApi/wiki/The-Get-Class)
 * [IsError](https://github.com/SirJosh3917/EEApi/wiki/IsError)
 * [Meet the Wrappers](https://github.com/SirJosh3917/EEApi/wiki/Meet-The-Wrappers)
